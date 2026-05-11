@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment1Services", "TemperatureConversion\Assignment1Services.csproj", "{495CCF46-F276-4BA4-A70E-36F6F15AF17A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment1Client", "MyWebApp\Assignment1Client.csproj", "{1C0EB0C7-4FB7-4CF3-AA3A-FDFC740923BF}"
+	ProjectSection(ProjectDependencies) = postProject
+		{495CCF46-F276-4BA4-A70E-36F6F15AF17A} = {495CCF46-F276-4BA4-A70E-36F6F15AF17A}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{495CCF46-F276-4BA4-A70E-36F6F15AF17A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{495CCF46-F276-4BA4-A70E-36F6F15AF17A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{495CCF46-F276-4BA4-A70E-36F6F15AF17A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{495CCF46-F276-4BA4-A70E-36F6F15AF17A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C0EB0C7-4FB7-4CF3-AA3A-FDFC740923BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C0EB0C7-4FB7-4CF3-AA3A-FDFC740923BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C0EB0C7-4FB7-4CF3-AA3A-FDFC740923BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C0EB0C7-4FB7-4CF3-AA3A-FDFC740923BF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C0D6D016-F475-4A4C-8995-F528F7ACC863}
+	EndGlobalSection
+EndGlobal
