@@ -52,3 +52,4 @@ TestResult.xml
 manuals/
 *.zip
 archive/
+.DS_Store
